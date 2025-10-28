@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap" rel="stylesheet">
+  <title>Music Playlist</title>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center; 
+      font-size: 2.5em; 
+      margin: 0 0 20px 0; 
+      color: #333; 
+    }
+
+    .accordion {
+      width: 80%;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .accordion-item {
+      background: #fff;
+      border: 1px solid #ddd;
+      margin-bottom: 10px;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .accordion-item h2 {
+      margin: 0;
+      padding: 15px;
+      background: #007bff;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .accordion-content {
+      display: none;
+      padding: 15px;
+      background: #f9f9f9;
+    }
+
+    .inside-accordion-item {
+      margin: 10px 0;
+    }
+
+    .inside-accordion-item h3 {
+      margin: 0;
+      padding: 10px;
+      background: #6c757d;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .inside-accordion-content {
+      display: none;
+      padding: 10px;
+      background: #e9ecef;
+    }
+
+    .inside-inside-accordion-item {
+      margin: 5px 0;
+    }
+
+    .inside-inside-accordion-item h4 {
+      margin: 0;
+      padding: 8px;
+      background: #343a40;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .inside-inside-accordion-content {
+      display: none;
+      padding: 8px;
+      background: #f1f1f1;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+</style>
+</head>
+  <body>
+
+    <div class = "accordion">
+
+      <div class = "accordion-item">
+        <h2>Rock</h2>
+
+        <div class = "accordion-content">
+          <div class = "inside-accordion-item">
+            <h3>Freddie Mercury (Queen)</h3>
+
+            <div class = "inside-accordion-content">
+              <div class = "inside-inside-accordion-item">
+                <h4>Bohemian Rhapsody</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=fJ9rUzIMcZQ&list=RDfJ9rUzIMcZQ&start_radio=1" target="_blank">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Queen-bohemian-rhapsody-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Somebody to love</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=kijpcUv-b8M&list=RDkijpcUv-b8M&start_radio=1" target="_blank">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Queen-somebody-to-love-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Don't stop me now</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=HgzGwKwLmgM&list=RDHgzGwKwLmgM&start_radio=1" target="_blank">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Queen-dont-stop-me-now-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>                    
+            </div>
+          </div>
+
+          <div class = "inside-accordion-item">
+            <h3>Robert Plant</h3>
+
+            <div class = "inside-accordion-content">
+              <div class = "inside-inside-accordion-item">
+                <h4>Stairway to heaven</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=QkF3oxziUI4&list=RDQkF3oxziUI4&start_radio=1">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Led-zeppelin-stairway-to-heaven-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Whole lotta love</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=HibBnC6SVk8&list=RDHibBnC6SVk8&start_radio=1" target="_blank">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Led-zeppelin-whole-lotta-love-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Black Dog</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=2KPEHohJMuw&list=RD2KPEHohJMuw&start_radio=1" target="_blank">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Led-zeppelin-black-dog-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class = "inside-accordion-item">
+            <h3>Steve Nicks</h3>
+
+            <div class = "inside-accordion-content">
+              <div class = "inside-inside-accordion-item">
+                <h4>Rhiannon</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=0xGPi-Al3zQ&list=RD0xGPi-Al3zQ&start_radio=1" target="_blank">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Fleetwood-mac-rhiannon-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Landslide</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=WM7-PYtXtJM&list=RDWM7-PYtXtJM&start_radio=1" target="_blank">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Fleetwood-mac-landslide-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Edge of Seventeen</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=3oZunnY-Cbs&list=RD3oZunnY-Cbs&start_radio=1" target="_blank">here</a></p>
+                  <p>Lyrics: <a href="https://genius.com/Stevie-nicks-edge-of-seventeen-lyrics" target="_blank">here</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NEW ONE BELOW -->
+
+      <div class = "accordion-item">
+        <h2>Rap</h2>
+
+        <div class = "accordion-content">
+          <div class = "inside-accordion-item">
+            <h3>Kodak Black</h3>
+
+            <div class = "inside-accordion-content">
+              <div class = "inside-inside-accordion-item">
+                <h4>Tunnel Vision</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=aCo598VyNh4">here</a></p>
+                  <p>Lyrics: <a href="https://music.apple.com/us/song/1839870927">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Heart and Mind</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/results?search_query=Kodak+Black+Heart+%26+Mind">here</a></p>  
+                  <p>Lyrics: <a href="https://lyrics.az/kodak-black/-/heart-mind.html">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>No Flockin'</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/results?search_query=Kodak+Black+No+Flockin">here</a></p>  
+                  <p>Lyrics: <a href="https://en.wikipedia.org/wiki/No_Flockin">here</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class = "inside-accordion-item">
+            <h3>King Von</h3>
+
+            <div class = "inside-accordion-content">
+              <div class = "inside-inside-accordion-item">
+                <h4>Crazy Story</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=QCnzKjML5iU">here</a></p>
+                  <p>Lyrics: <a href="https://www.shazam.com/track/452315765/crazy-story">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Armed & Dangerous</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=vAMFKCSkeAI">here</a></p>
+                  <p>Lyrics: <a href="https://www.shazam.com/en-gb/song/1536950464/armed-and-dangerous">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Took Her to the O</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=X1rnIBLtNPw">here</a></p>
+                  <p>Lyrics: <a href="https://vibromedia.com/took-her-to-the-o-lyrics/">here</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class = "inside-accordion-item">
+            <h3>Sleepy Hallow</h3>
+
+            <div class = "inside-accordion-content">
+              <div class = "inside-inside-accordion-item">
+                <h4>2 Fake</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=HvcvFxfxyeM">here</a></p>
+                  <p>Lyrics: <a href="https://www.shazam.com/song/1484726274/2-fake">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Lowkey</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=G5uR0mg45sg">here</a></p>
+                  <p>Lyrics: <a href="https://www.lyricskid.com/lyrics/sleepy-hallow-lyrics/lowkey-lyrics.html">here</a></p>
+                </div>
+              </div>
+
+              <div class = "inside-inside-accordion-item">
+                <h4>Cupid's Guidiance</h4>
+
+                <div class = "inside-inside-accordion-content">
+                  <p>Audio: <a href="https://www.youtube.com/watch?v=0ZNJ5IdW9UY">here</a></p>
+                  <p>Lyrics: <a href="https://www.shazam.com/song/1729279121/cupids-guidance/music-video">here</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+
+  <script>
+    var items = document.querySelectorAll (".accordion-item");
+    var inside_items = document.querySelectorAll (".inside-accordion-item");
+    var inside_inside_items = document.querySelectorAll (".inside-inside-accordion-item");
+
+    items.forEach (item => {
+      item.addEventListener ("click", function (e) {
+        if (e.target.classList.contains('.inside-accordion-item') || e.target.closest('.inside-accordion-item')) {
+          return;
+        }
+        
+        var content = item.querySelector (".accordion-content");
+    
+        if (content.style.display == "none"){
+          content.style.display = "block";
+        } else {
+          content.style.display = "none";
+        }
+      });
+    });
+
+    inside_items.forEach (inside_item => {
+      inside_item.addEventListener ("click", function (e) {
+        if (e.target.classList.contains('.inside-inside-accordion-item') || e.target.closest('.inside-inside-accordion-item')) {
+          return;
+        }
+        
+        var content = inside_item.querySelector (".inside-accordion-content");
+
+        if (content.style.display == "none"){
+          content.style.display = "block";
+        } else {
+          content.style.display = "none";
+        }
+      });
+    });
+
+    inside_inside_items.forEach (inside_inside_item => {
+      inside_inside_item.addEventListener ("click", function () {
+        var content = inside_inside_item.querySelector (".inside-inside-accordion-content");
+
+        if (content.style.display == "none"){
+          content.style.display = "block";
+        } else {
+          content.style.display = "none";
+        }
+      });
+    });
+
+    
+  </script>
+</body>
+</html>	
